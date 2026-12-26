@@ -1,5 +1,9 @@
 # Log Analyzer
 
+## Architecture
+
+[![log-analyzer architecture diagram](https://gitdiagram.com/mohamed-ashfak/log-analyzer/diagram.png)](https://gitdiagram.com/mohamed-ashfak/log-analyzer)
+
 Small Python script I made while learning Linux troubleshooting.
 When something breaks, first thing is checking logs. Reading a full
 log file line by line is slow, so this counts how many ERROR,
